@@ -1,0 +1,22 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 VRAMfarm
+
+The data in the data/ directory (models.json, models.csv, gpus.json, gpus.csv),
+the data embedded in calc/index.html, and the text of README.md are licensed
+under the Creative Commons Attribution 4.0 International License.
+
+You are free to share (copy and redistribute in any medium or format) and adapt
+(remix, transform and build upon) this material for any purpose, even
+commercially, as long as you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Suggested attribution:
+  "GPU VRAM requirements" by VRAMfarm (https://vramfarm.com),
+  https://github.com/vramfarm/gpu-vram-requirements, CC BY 4.0
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+The values are approximate and provided "as is", without warranty of any kind.
+Source code in calc/ is licensed separately under the MIT License (see LICENSE).
