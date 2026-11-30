@@ -1,0 +1,21 @@
+slug,name,segment,arch,year,vram_gb,mem_type,bandwidth_gbs,fp16_tflops,fp32_tflops,tdp_w
+b200,B200,datacenter,Blackwell,2024,192,HBM3e,8000,2250,80,1000
+h200,H200,datacenter,Hopper,2024,141,HBM3e,4800,989,67,700
+h100,H100 SXM,datacenter,Hopper,2022,80,HBM3,3350,989,67,700
+a100,A100 80GB,datacenter,Ampere,2020,80,HBM2e,2039,312,19.5,400
+l40s,L40S,datacenter,Ada Lovelace,2023,48,GDDR6,864,362,91.6,350
+l40,L40,datacenter,Ada Lovelace,2022,48,GDDR6,864,181,90.5,300
+l4,L4,datacenter,Ada Lovelace,2023,24,GDDR6,300,121,30.3,72
+rtx-pro-6000,RTX PRO 6000 Blackwell,workstation,Blackwell,2025,96,GDDR7,1792,500,125,600
+rtx-a6000,RTX A6000,workstation,Ampere,2020,48,GDDR6,768,155,38.7,300
+rtx-a5000,RTX A5000,workstation,Ampere,2021,24,GDDR6,768,111,27.8,230
+rtx-a4000,RTX A4000,workstation,Ampere,2021,16,GDDR6,448,76.7,19.2,140
+rtx-5090,RTX 5090,consumer,Blackwell,2025,32,GDDR7,1792,210,104.8,575
+rtx-5080,RTX 5080,consumer,Blackwell,2025,16,GDDR7,960,113,56.3,360
+rtx-5070-ti,RTX 5070 Ti,consumer,Blackwell,2025,16,GDDR7,896,88,43.9,300
+rtx-4090,RTX 4090,consumer,Ada Lovelace,2022,24,GDDR6X,1008,165,82.6,450
+rtx-4080,RTX 4080,consumer,Ada Lovelace,2022,16,GDDR6X,717,97.5,48.7,320
+rtx-4060-ti,RTX 4060 Ti 16GB,consumer,Ada Lovelace,2023,16,GDDR6,288,44,22.1,165
+rtx-3090,RTX 3090,consumer,Ampere,2020,24,GDDR6X,936,71,35.6,350
+rtx-3080,RTX 3080,consumer,Ampere,2020,10,GDDR6X,760,59.5,29.8,320
+rtx-3060,RTX 3060 12GB,consumer,Ampere,2021,12,GDDR6,360,25.6,12.7,170

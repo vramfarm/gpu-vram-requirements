@@ -1,0 +1,42 @@
+id,name,task,vram_gb,precision,params_b,license,notes
+sdxl,SDXL 1.0,image,10,fp16,,,"Base model at 1024x1024, single image"
+flux-dev-fp8,Flux.1 dev,image,16,fp8,,,fp8 weights in ComfyUI
+qwen-image-fp8,Qwen-Image,image,24,fp8,,Apache-2.0,fp8 diffusion model + fp8 text encoder
+wan22-5b,Wan 2.2 5B,video,22,fp16,,,"Text/image to video, 720p"
+wan22-14b-fp8,Wan 2.2 14B,video,30,fp8,,,fp8 weights; 48 GB is more comfortable for longer clips
+qwen3-8b,Qwen3 8B,chat,7,4bit,8,Apache-2.0,4-bit quantized (e.g. Ollama default)
+qwen3-32b,Qwen3 32B,chat,21,4bit,32,Apache-2.0,4-bit; long context (32K) needs more than 24 GB
+llama33-70b,Llama 3.3 70B,chat,43,4bit,70,,4-bit; fits a single 48 GB card
+qwen3-235b,Qwen3 235B,chat,136,4bit,235,Apache-2.0,"Mixture-of-experts, 4-bit"
+chatterbox-tts,Chatterbox TTS,voice,8,fp16,,MIT,Multilingual text to speech
+whisper-large-v3,Whisper large-v3,voice,10,fp16,,,Speech recognition
+flux-lora-train,Flux LoRA training,train,24,lora,,,LoRA fine-tune of Flux.1 dev
+llama31-8b-full-ft,Llama 3.1 8B full fine-tune,train,70,full,8,,"Full-parameter fine-tune, bf16 with optimizer states"
+sd15,Stable Diffusion 1.5,image,6,fp16,,,512x512 generation
+sdxl-controlnet-lora,SDXL + ControlNet + LoRA,image,16,fp16,,,SDXL with ControlNet and LoRA loaded
+sd35-large,SD 3.5 Large,image,24,fp16,,,
+flux-schnell-fp8,Flux.1 schnell,image,16,fp8,,,
+flux-dev-fp16,Flux.1 dev (fp16),image,24,fp16,,,Full-precision weights
+qwen-image-fp16,Qwen-Image (fp16),image,48,fp16,,Apache-2.0,Without quantization
+qwen-image-edit-fp8,Qwen-Image-Edit,image,24,fp8,,Apache-2.0,"Image editing, fp8"
+qwen-image-edit-fp16,Qwen-Image-Edit (fp16),image,48,fp16,,Apache-2.0,Without quantization
+hidream-o1-fp8,HiDream-O1 Image Dev,image,24,fp8,,MIT,fp8 checkpoint + fp8 text encoder
+wan22-14b-fp16,Wan 2.2 14B (fp16),video,80,fp16,,,Without quantization
+whisper-small-medium,Whisper small / medium,voice,6,fp16,,,
+whisper-large-v3-faster,Whisper large-v3 (faster-whisper),voice,8,fp16,,,CTranslate2 backend
+qwen3-tts-1.7b,Qwen3-TTS 1.7B,voice,12,fp16,,Apache-2.0,"Text to speech, custom voice"
+voxcpm2,VoxCPM2,voice,12,fp16,,Apache-2.0,"Text to speech, voice cloning"
+llama32-3b,Llama 3.2 3B,chat,2,4bit,3,,"Formula estimate; fp16 ~7 GB, 8-bit ~4 GB"
+llama31-8b,Llama 3.1 8B,chat,6,4bit,8,,"Formula estimate; fp16 ~18 GB, 8-bit ~9 GB"
+llama31-405b,Llama 3.1 405B,chat,268,4bit,405,,"Formula estimate; fp16 ~891 GB, 8-bit ~446 GB"
+qwen25-7b,Qwen2.5 7B,chat,5,4bit,7,,"Formula estimate; fp16 ~16 GB, 8-bit ~8 GB"
+qwen25-14b,Qwen2.5 14B,chat,10,4bit,14,,"Formula estimate; fp16 ~31 GB, 8-bit ~16 GB"
+qwen25-32b,Qwen2.5 32B,chat,22,4bit,32,,"Formula estimate; fp16 ~71 GB, 8-bit ~36 GB"
+qwen25-72b,Qwen2.5 72B,chat,48,4bit,72,,"Formula estimate; fp16 ~159 GB, 8-bit ~80 GB"
+qwen3-14b,Qwen3 14B,chat,10,4bit,14,Apache-2.0,"Formula estimate; fp16 ~31 GB, 8-bit ~16 GB"
+mimo-9b,MiMo 9B,chat,6,4bit,9,MIT,"Formula estimate; fp16 ~20 GB, 8-bit ~10 GB"
+deepseek-r1-distill-7b,DeepSeek R1 Distill 7B,chat,5,4bit,7,,"Formula estimate; fp16 ~16 GB, 8-bit ~8 GB"
+deepseek-r1-distill-14b,DeepSeek R1 Distill 14B,chat,10,4bit,14,,"Formula estimate; fp16 ~31 GB, 8-bit ~16 GB"
+deepseek-r1-distill-32b,DeepSeek R1 Distill 32B,chat,22,4bit,32,,"Formula estimate; fp16 ~71 GB, 8-bit ~36 GB"
+deepseek-r1-distill-70b,DeepSeek R1 Distill 70B,chat,47,4bit,70,,"Formula estimate; fp16 ~154 GB, 8-bit ~77 GB"
+deepseek-r1-671b,"DeepSeek R1 / V3 (671B, MoE)",chat,443,4bit,671,,"Formula estimate; fp16 ~1477 GB, 8-bit ~739 GB"
